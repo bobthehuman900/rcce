@@ -1,6 +1,6 @@
 # RCCE
 
-Short description of what this project does.
+RCCE is a chess engine!
 
 ## Run
 
