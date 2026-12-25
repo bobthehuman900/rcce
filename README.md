@@ -1,6 +1,6 @@
 # RCCE
 
-RCCE is a chess engine!
+RCCE is a chess engine! 
 
 ## Run
 
