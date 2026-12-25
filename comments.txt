@@ -1,0 +1,39 @@
+# RCCE comments: write your text between the quotes.
+# Blank "" entries are ignored. Lines starting with # are notes.
+# You can repeat a line to give RCCE several comments to pick from.
+
+# RCCE captures your piece
+pawn:capture = "Ha! My pawn now!"
+knight:capture = "You lost your knight!"
+bishop:capture = "bye bye bishopy"
+rook:capture = "You did NOT sacrifice the rook brosirsky"
+queen:capture = "queen all for me!"
+
+# RCCE loses a piece
+pawn:captured = "pawny ):"
+knight:captured = "i WANTED that knight"
+bishop:captured = "poor bisopy"
+rook:captured = "AND I SACRIFICE THE ROOK!"
+queen:captured = "ooo oo oo i sac the queen"
+
+# RCCE promotes a pawn (named after the new piece)
+queen:promote = "thats now a queen!"
+rook:promote = "why did i promote to a rook instead of a queen? BECAUSE IM CRAZY!"
+bishop:promote = "i guess bishop promoting is the cool hip thing now!"
+knight:promote = "why did i do this?"
+# Used when the line for the new piece is blank
+pawn:promote = "huh?"
+
+# Game over
+won:comment = "I WON! YOU LOST! HAW HAW!"
+lost:comment = "):"
+stale:comment = "stalemate! thats a bit sad"
+
+# Random chatter: one comment per line, add as many as you like
+idle:comments {
+"Hello brosisky"
+"Whats the capital of pants?"
+"Oh tee hee hee!"
+"I eat food off the roof!"
+"i liek squirbos"
+}
